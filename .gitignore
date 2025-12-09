@@ -1,0 +1,14 @@
+# Excel files
+*.xlsm
+*.xlsx
+*.xlam
+*.xlsb
+
+# Temporary files
+~$*.xls*
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
